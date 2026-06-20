@@ -1,0 +1,6 @@
+{
+  "name": "Iqra University Online Degree Attestation System",
+  "description": "An official blockchain-certified, instant degree attestation and verification portal for Iqra University students and verification officers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
